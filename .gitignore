@@ -1,0 +1,8 @@
+# Keep native design projects and firmware out of this documentation showcase.
+# Only the two reviewed exports and documentation are included.
+*
+!/.gitignore
+!/README.md
+!/hardware/
+!/hardware/pcb-bottom.png
+!/hardware/schematic.png
